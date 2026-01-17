@@ -1,0 +1,9 @@
+.ipynb_checkpoints
+.venv
+*.pyc
+
+# Model files
+*.pth
+
+# GPT-2 Model Weights
+gpt2/
