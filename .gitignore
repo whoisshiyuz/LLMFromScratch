@@ -7,3 +7,7 @@
 
 # GPT-2 Model Weights
 gpt2/
+
+checkpoints/
+sms_spam_collection.zip
+sms_spam_collection/
